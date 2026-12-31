@@ -42,7 +42,7 @@ CSV audit and analytical tables, PNG visualizations, JSON evaluation metrics, an
 
 ## Reference results
 The forward-CV-selected "ridge" achieved held-out next-day MAE 887.5 rentals/day, compared with 1210.5 for the weekly seasonal-naive benchmark (26.7% reduction). Test R² was 0.608. This supports further evaluation of rolling next-day planning, but does not prove improvement at different locations or in multi-step forecasts.
-
+![Forecast vs actual](reference_results/forecast_vs_actual.png)
 Reference outputs were generated from the real public dataset.
 
 ## Responsible use
