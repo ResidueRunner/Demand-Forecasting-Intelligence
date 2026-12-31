@@ -1,0 +1,29 @@
+{
+  "project": "05_demand_forecasting",
+  "intended_use": "Educational next-day demand forecasting and chronological validation.",
+  "data_source": "UCI Bike Sharing: https://doi.org/10.24432/C5W894 (CC BY 4.0)",
+  "metrics": {
+    "selected_model": "ridge",
+    "train_n": 579,
+    "test_n": 145,
+    "test": {
+      "mae": 887.5228994171495,
+      "rmse": 1176.6571427071258,
+      "r2": 0.6078658380786608
+    },
+    "baseline_test": {
+      "mae": 2199.310344827586,
+      "rmse": 2472.507915680645,
+      "r2": -0.7314509347195111
+    },
+    "seasonal_naive_test": {
+      "mae": 1210.503448275862,
+      "rmse": 1771.7390969288358,
+      "r2": 0.11093329693086229
+    }
+  },
+  "limitations": "Historical system-wide demand from one network, with no station inventory or operational constraints. Actual lagged demand is assumed available each day. No future weather or multi-step deployment validation. Temporal holdout indicates historical performance, not a guarantee.",
+  "random_seed": 42,
+  "python": "3.12.16",
+  "scikit_learn": "1.8.0"
+}
