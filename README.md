@@ -33,8 +33,7 @@ python -m pip install -r requirements.txt
 python run.py
 python -m unittest discover -s tests
 ```
-Or upload `analysis.ipynb` to Google Colab and run all cells (CPU). Four UCI notebooks download their datasets automatically; you can also set PORTFOLIO_DATA_FILE to a local source file before loading. The diabetes dataset is bundled with scikit-learn. If automatic download fails, download day.csv or the Bike Sharing UCI ZIP and pass --data PATH.
-
+Or upload `analysis.ipynb` to Google Colab and run all cells (CPU). If automatic download fails, download day.csv or the Bike Sharing UCI ZIP and pass --data PATH.
 ## Outputs
 CSV audit and analytical tables, PNG visualizations, JSON evaluation metrics, and a serialized model when applicable. Review the notebook for method choices and evidence. Do not unpickle files from untrusted sources.
 
